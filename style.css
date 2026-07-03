@@ -1,0 +1,135 @@
+body {
+  margin: -10px;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5;
+}
+.topo{
+  margin-top: 8px;
+  background-color:#0d0d0d;
+  height: 75px;
+  
+}
+header {
+  position: relative; /* cria contexto para posicionar o círculo */
+  background-color: #0d0d0d;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 40px;
+  overflow: visible;
+}
+
+.foto {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #fff;
+  position: absolute;
+  bottom: -75px;   /* metade da altura do círculo */
+  left: 40px;      /* ajusta a posição horizontal */
+  background-color: #000;
+  display: flex;
+  margin-left: 43.7%;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.titulo{
+  padding-bottom: 20px;
+  margin-left: auto;
+  margin-right: 10px;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+nav{
+    background-color: #111;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-left: auto;
+  }
+.botao{
+  text-decoration: none;
+  color: purple;
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+  padding: 3px 15px;
+  top: 5px;
+  transition: all 0.3s ease;
+}
+.botaoativo{
+  text-decoration: none;
+  color: white;
+  background-color: #707070;
+  border: 1px solid #ccc;
+  padding: 3px 15px;
+  top: 5px;
+  transition: all 0.3s ease;
+}
+.botao:hover{
+  background-color: aqua;
+}
+.formulario{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.areadetexto{
+  width: 800px;
+  height: 400px;
+  background-color: lightblue;
+  border: 0px;
+  display: flex;
+  align-items: center;
+  justify-content:  center;
+}
+
+@media (max-width: 768px) {
+  /* Ajustes para tablets e celulares */
+  .foto {
+    width: 120px;
+    height: 120px;
+  }
+
+  .titulo {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Ajustes para celulares pequenos */
+  .foto {
+    width: 90px;
+    height: 90px;
+  }
+
+  .titulo {
+    font-size: 1.2rem;
+  }
+
+  .botao, .botaoativo {
+    width: 100%;
+    text-align: center;
+  }
+}
